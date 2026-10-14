@@ -1,31 +1,31 @@
 <h1 align="center">Hi! I'm Gabriel</h1>
 
 <p align="center">
-  I mostly do mobile. Swift and SwiftUI, plus React Native when it isn't only Apple.<br/>
-  Two years of production apps. A couple of mine are on the App Store. São Mateus, Brazil.
+  Software developer. Swift and SwiftUI for iOS and macOS, React Native, and front-end with React and TypeScript.<br/>
+  About two years shipping production software. MyTempo on the App Store and Google Play. São Mateus, Brazil.
 </p>
 
 ## Featured
 
 **[Grid Walk](https://github.com/GabrielDazzi/GridWalk)**
 
-Free, open source. Race weekend companion for macOS and iPhone. SwiftUI, sits in the menu bar.
+Free, open source (MIT). Race weekend companion for the macOS menu bar and iPhone. SwiftUI and AppKit.
 
 **[VogaTrip](https://apps.apple.com/us/app/vogatrip/id6753733983)**
 
-Trip budgets on iPhone and iPad. [Repo](https://github.com/GabrielDazzi/Voga).
+Trip budgets for iPhone and iPad, in Swift. Works offline, with iCloud sync. [Repo](https://github.com/GabrielDazzi/Voga).
 
 **[PetZelo](https://apps.apple.com/us/app/petzelo/id6753752026)**
 
-Paid app on the App Store.
+Paid Swift app for pet information. On the App Store.
 
 **[Loop](https://tcc.gabrieldazzi.com)**
 
-My capstone. SwiftUI app, Swift backend (Vapor), tested on a real server. Paused.
+Capstone. SwiftUI app with a Vapor backend, tested on a server. Paused.
 
-**[feat(wallpaper): add menu panel still picker](https://github.com/vorssaint/vorssaint-utils/pull/1836)**
+**[vorssaint-utils](https://github.com/vorssaint/vorssaint-utils/pull/1836)**
 
-Merged in Sep 2026. [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils), ~21k stars.
+Open-source contribution merged in September 2026: still-image wallpaper selection in the menu panel.
 
 ### Programming Languages
 <p align="left">
@@ -66,6 +66,6 @@ Merged in Sep 2026. [vorssaint-utils](https://github.com/vorssaint/vorssaint-uti
 ## Links
 
 - [gabrieldazzi.com](https://gabrieldazzi.com)
-- [LinkedIn](https://www.linkedin.com/in/gabriel-bonomo-dazzi-ab18452ba)
+- [LinkedIn](https://www.linkedin.com/in/gabriel-dazzi-ab18452ba/)
 
 <img width="1366" height="500" alt="Banner" src="https://github.com/user-attachments/assets/568751aa-a884-4d7d-bbcd-3a7274ef52bb" />
