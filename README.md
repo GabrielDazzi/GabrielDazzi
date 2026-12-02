@@ -17,7 +17,7 @@ Trip budgets for iPhone and iPad, in Swift. Works offline, with iCloud sync. [Re
 
 **[PetZelo](https://apps.apple.com/us/app/petzelo/id6753752026)**
 
-Paid Swift app for pet information. On the App Store.
+Swift app for pet information. On the App Store.
 
 **[Loop](https://tcc.gabrieldazzi.com)**
 
