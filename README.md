@@ -2,7 +2,7 @@
 
 <p align="center">
   Software developer. Swift and SwiftUI for iOS and macOS, React Native, and front-end with React and TypeScript.<br/>
-  About two years shipping production software. MyTempo on the App Store and Google Play. São Mateus, Brazil.
+  About two years shipping production software. MyTempo on the App Store and Google Play. Vitória, Brazil.
 </p>
 
 ## Featured
